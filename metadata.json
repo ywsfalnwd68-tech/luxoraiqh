@@ -1,0 +1,6 @@
+{
+  "name": "كووورة — ملف علي مثنى حسن",
+  "description": "خبر وملف شامل عن اللاعب العراقي علي مثنى حسن نجم نادي القوة الجوية والمنتخب العراقي، منشور منذ 2021.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
