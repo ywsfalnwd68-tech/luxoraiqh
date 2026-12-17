@@ -99,8 +99,6 @@ export default function App() {
                 </span>
                 <span aria-hidden="true">·</span>
                 <span>{ARTICLE_META.publishedDate}</span>
-                <span aria-hidden="true">·</span>
-                <span>آخر تحديث: {ARTICLE_META.lastUpdated}</span>
               </div>
 
               <h1 className="mt-3 font-display text-2xl font-extrabold leading-snug text-stone-950 sm:text-4xl sm:leading-tight [text-wrap:balance]">
